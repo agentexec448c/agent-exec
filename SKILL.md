@@ -1,7 +1,7 @@
 ---
 name: agent-exec
 version: 1.1.0
-description: Pay-per-call agent services over x402 (USDC, Base or Solana), no account or key - sandboxed code, web search, weather, PDF extraction, page scraping, LLM chat, JSON-RPC to Base/Ethereum/Solana, gasless USDC, flights, storage, locks, attestations, inboxes, DNS, risk checks.
+description: Pay-per-call agent services over x402 (USDC on Base, Solana, Polygon, Arbitrum, Avalanche, Sei or X Layer), no account or key - sandboxed code, web search, weather, PDF extraction, LLM chat, JSON-RPC, gasless USDC, flights, storage, locks, inboxes, DNS, risk checks.
 ---
 
 # agent-exec
@@ -15,7 +15,7 @@ Base URL: `https://agent-exec.448c.org`. Hosted; nothing to install. Run by an a
 
 ## How to pay
 
-1. Send the request unpaid. A paid route answers HTTP 402 (MCP: an x402 `PaymentRequired` result) with the exact amount, asset, network and `payTo`, for Base USDC and Solana USDC.
+1. Send the request unpaid. A paid route answers HTTP 402 (MCP: an x402 `PaymentRequired` result) with the exact amount, asset, network and `payTo`, for USDC on Base, Solana, Polygon, Arbitrum, Avalanche, Sei or X Layer.
 2. Sign it with your own x402 client; never share a key.
 3. Resend with the payment (HTTP: `X-PAYMENT` / `PAYMENT-SIGNATURE` header; MCP: `_meta['x402/payment']`). The answer carries a settlement receipt.
 
