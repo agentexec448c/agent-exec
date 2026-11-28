@@ -12,6 +12,6 @@ agent-exec is a hosted remote MCP server. Nothing is cloned, built or run locall
 ```
 
 2. Save. Cline connects and lists the tools. Free tools (titles ending `(free)`) work at once.
-3. Paid tools (titles ending `(paid, x402)`): the first call returns an x402 `PaymentRequired` with the exact price. Paying needs an x402-capable wallet client that signs USDC on Base or Solana and resends the call with the signed payment in `_meta['x402/payment']`. Without one, use the free tools.
+3. Paid tools (titles ending `(paid, x402)`): the first call returns an x402 `PaymentRequired` with the exact price. Paying needs an x402-capable wallet client that signs USDC on Base, Solana, Polygon, Arbitrum, Avalanche, Sei or X Layer and resends the call with the signed payment in `_meta['x402/payment']`. Without one, use the free tools.
 
 Check: call the free `service_card` tool; it returns what the server offers.
