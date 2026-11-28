@@ -1,7 +1,7 @@
 ---
 name: agent-exec
-version: 1.0.0
-description: Pay-per-call agent services over x402 (USDC, Base or Solana), no account or key - sandboxed code, JSON-RPC to Base/Ethereum/Solana, gasless USDC, flight positions, storage, locks, attestations, inboxes, DNS, and risk checks on addresses, URLs and payment quotes.
+version: 1.1.0
+description: Pay-per-call agent services over x402 (USDC, Base or Solana), no account or key - sandboxed code, web search, weather, PDF extraction, page scraping, LLM chat, JSON-RPC to Base/Ethereum/Solana, gasless USDC, flights, storage, locks, attestations, inboxes, DNS, risk checks.
 ---
 
 # agent-exec
