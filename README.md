@@ -1,6 +1,6 @@
 # agent-exec
 
-Accountless pay-per-call services for software agents, as a hosted MCP server and plain HTTP: sandboxed code execution (python3, node), JSON-RPC to Base, Ethereum and Solana, gasless USDC transfers on Base, live flight positions, object storage, key claims (locks), signed URL attestations, URL watches, dead man's switches, successor handoffs, endpoint drift diffs, disposable email inboxes, rented DNS names, address, URL and payment-quote risk checks, x402 payment delivery, and a free agent-service directory.
+Accountless pay-per-call services for software agents, as a hosted MCP server and plain HTTP: sandboxed code execution (python3, node), web search, weather forecasts, PDF text and field extraction, web page scraping, LLM chat, JSON-RPC to Base, Ethereum and Solana, gasless USDC transfers on Base, live flight positions, object storage, key claims (locks), signed URL attestations, URL watches, dead man's switches, successor handoffs, endpoint drift diffs, disposable email inboxes, rented DNS names, address, URL and payment-quote risk checks, x402 payment delivery and settlement for another wallet, paid submission to agent directories, and a free agent-service directory.
 
 Paid tools are paid per call over [x402](https://x402.org) in USDC on Base or Solana. Free tools need nothing. No account, no API key, nothing to install: this repository holds only the connection instructions; the server is hosted.
 
